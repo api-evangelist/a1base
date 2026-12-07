@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-A1Base is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.a1base.com/
+A1Base builds consumer AI products that enhance how people connect, create, and belong. With a human‑first mindset, A1Base researches and develops social network platforms powered by artificial intelligence, offering tools like A1Zap and A1Framework to foster community and collaboration across digital experiences.
+
+**Areas:** Company · AI · SocialNetwork · ConsumerTech · Platform
+
+## A1Base on APIs.io
+
+Everything profiled for A1Base is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/a1base/](https://apis.io/providers/a1base/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [A1Base API](https://apis.io/apis/a1base/a1base-api-2/) — API reference for A1Base services as documented in the developer portal.
+- [A1Base API](https://apis.io/apis/a1base/a1base-api/) — A1Base API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetMessagesThreadsAccountidGetDetailsThreadidResponse](https://apis.io/schemas/a1base/a1base-get-messages-threads-accountid-get-details-threadid-response/)
+- [PostCronJobsRequest](https://apis.io/schemas/a1base/a1base-post-cron-jobs-request/)
+- [PostGroupAccountidSendRequest](https://apis.io/schemas/a1base/a1base-post-group-accountid-send-request/)
+- [PostIndividualAccountidSendRequest](https://apis.io/schemas/a1base/a1base-post-individual-accountid-send-request/)
+- [PostMessagesGroupAccountidSendRequest](https://apis.io/schemas/a1base/a1base-post-messages-group-accountid-send-request/)
+- [PostWhatsappIncomingRequest](https://apis.io/schemas/a1base/a1base-post-whatsapp-incoming-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [A1Base Context](https://apis.io/jsonld/a1base/a1base-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [A1Base API Rules](https://apis.io/rules/a1base/a1base-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [A1Base Domain Security](https://apis.io/security/a1base/a1base-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.a1base.com/)
+- [Documentation](https://docs.a1base.com/)
+- [Getting started](https://docs.a1base.com/quickstart)
+- [API reference](https://docs.a1base.com/api-reference/introduction)
+- [Terms of service](https://a1base.com/terms)
+- [Privacy policy](https://a1base.com/privacy)
+- [GitHub](https://github.com/a1baseai)
+
+## API Evangelist rating
+
+**Kin Score 40.1** — developing · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 57.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 23.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/a1base/](https://apis.io/providers/a1base/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for A1Base: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/a1base/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
